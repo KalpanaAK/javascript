@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<select id="city" onchange="pick()">
+  <option>Select City</option>
+  <option>Chennai</option>
+  <option>Bangalore</option>
+  <option>Delhi</option>
+</select>
+
+<p id="res"></p>
+
+<script>
+function pick() {
+  let c = document.getElementById("city").value;
+  document.getElementById("res").innerHTML = "You selected: " + c;
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input id="fname" placeholder="First Name">
+<input id="lname" placeholder="Last Name">
+<button onclick="generate()">Generate</button>
+<p id="output"></p>
+
+<script>
+function generate() {
+  let first = document.getElementById("fname").value;
+  let last = document.getElementById("lname").value;
+  document.getElementById("output").innerHTML = first + " " + last;
+}
+</script>
+
+</body>
+</html>

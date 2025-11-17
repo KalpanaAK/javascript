@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input id="box" onkeyup="show()" placeholder="Type...">
+<p id="out"></p>
+
+<script>
+function show() {
+  document.getElementById("out").innerHTML =
+    document.getElementById("box").value;
+}
+</script>
+
+</body>
+</html>

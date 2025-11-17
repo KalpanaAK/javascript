@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input id="txt" placeholder="Type something">
+<button onclick="update()">Show</button>
+<p id="out"></p>
+
+<script>
+function update() {
+  let x = document.getElementById("txt").value;
+  document.getElementById("out").innerHTML = x;
+}
+</script>
+
+</body>
+</html>

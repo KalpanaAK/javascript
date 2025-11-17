@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input id="text" placeholder="Enter something">
+<button onclick="save()">Save</button>
+<p id="out"></p>
+
+<script>
+function save() {
+  let t = document.getElementById("text").value;
+  localStorage.setItem("data", t);
+  document.getElementById("out").innerHTML = "Saved: " + t;
+}
+</script>
+
+</body>
+</html>
